@@ -6,13 +6,13 @@ The project focuses on building reporting-ready datasets using Python and presen
 
 ---
 
-## Dashboard Preview
+## Dashboard Preview:
 
 ![Excel Dashboard Preview](dashboard-preview.png)
 
 ---
 
-## Project Objective
+## Project Objective:
 
 Organizations process millions of financial transactions every day and require timely reporting to monitor operational performance, identify unusual activity, and support business decision-making.
 
@@ -20,7 +20,7 @@ This project simulates a reporting workflow by generating automated reporting da
 
 ---
 
-## Dataset
+## Dataset:
 
 The dataset contains over **6.3 million financial transactions** and includes:
 
@@ -33,7 +33,7 @@ The dataset contains over **6.3 million financial transactions** and includes:
 
 ---
 
-## Tools Used
+## Tools Used:
 
 - Python
 - Pandas
@@ -43,11 +43,11 @@ The dataset contains over **6.3 million financial transactions** and includes:
 
 ---
 
-## Project Workflow
+## Project Workflow:
 
 ### 1. Data Preparation
 
-Raw transaction data was cleaned and validated using Python.
+Raw transaction data was cleaned and audited using Python.
 
 This included:
 
